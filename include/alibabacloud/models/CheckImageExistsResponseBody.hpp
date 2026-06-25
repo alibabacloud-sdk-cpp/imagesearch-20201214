@@ -169,17 +169,29 @@ namespace Models
 
 
     protected:
+      // Image category.
       shared_ptr<int32_t> categoryId_ {};
+      // User-defined content.
       shared_ptr<string> customContent_ {};
+      // Integer-type property.
       shared_ptr<int32_t> intAttr_ {};
+      // Integer-type property.
       shared_ptr<int32_t> intAttr2_ {};
+      // Integer-type property.
       shared_ptr<int32_t> intAttr3_ {};
+      // Integer-type property.
       shared_ptr<int32_t> intAttr4_ {};
+      // Image name.
       shared_ptr<string> picName_ {};
+      // Product ID.
       shared_ptr<string> productId_ {};
+      // String-type property.
       shared_ptr<string> strAttr_ {};
+      // String-type property.
       shared_ptr<string> strAttr2_ {};
+      // String-type property.
       shared_ptr<string> strAttr3_ {};
+      // String-type property.
       shared_ptr<string> strAttr4_ {};
     };
 
@@ -230,11 +242,19 @@ namespace Models
 
 
   protected:
+    // Description information of all returned products.
     shared_ptr<CheckImageExistsResponseBody::Auctions> auctions_ {};
+    // Error code.  
+    // - 0: Succeeded.  
+    // - Non-zero: Failed.
     shared_ptr<int32_t> code_ {};
+    // Indicates whether the image exists.
     shared_ptr<bool> exists_ {};
+    // Error message.
     shared_ptr<string> msg_ {};
+    // Request ID.
     shared_ptr<string> requestId_ {};
+    // Indicates whether the request succeeded.
     shared_ptr<bool> success_ {};
   };
 
